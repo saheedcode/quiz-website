@@ -242,7 +242,7 @@ body{
 
     
 }
-
+/*
 @media only screen and (max-width: 767px) {
     body{
         font-size: 14px;
@@ -258,6 +258,7 @@ body{
     }
    
 }
+*/
 
 .quiz-box h1{
     font-size: 32px;
@@ -476,3 +477,4 @@ transition: .3s;
 
 
 }
+
