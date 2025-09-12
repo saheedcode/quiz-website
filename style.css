@@ -22,7 +22,7 @@ body{
     left: 0;
     width: 100%;
     padding: 20px 10px;
-    flex-direction:row;
+    flex-direction: column;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -33,9 +33,11 @@ body{
     color:#fff;
     text-decoration: none;
     font-weight: 700;
-    filter: drop-shadow(0 0 5px #09001d)
+    filter: drop-shadow(0 0 5px #09001d);
+    position:fixed;
 }
 .navbar a {
+    display :flex;
     font-size:18px;
     color: #fff;
     text-decoration: none;
@@ -479,6 +481,7 @@ transition: .3s;
 
 
 }
+
 
 
 
