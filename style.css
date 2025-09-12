@@ -51,11 +51,12 @@ body{
 
 
 .main{
-    min-height: 100vh;
+    min-height: 500px;
     background: purple;
     background-size: cover;
     transition: .3s ease;
     pointer-events: auto;
+    
 }
 .main.active{
     filter:blur(15px);
@@ -477,4 +478,5 @@ transition: .3s;
 
 
 }
+
 
