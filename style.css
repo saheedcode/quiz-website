@@ -22,7 +22,7 @@ body{
     left: 0;
     width: 100%;
     padding: 20px 10px;
-    flex-direction: column;
+    flex-direction: row;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -53,8 +53,8 @@ body{
 
 
 .main{
-    min-height: 200vh;
-     min-width: 200vh;
+    min-height: 100vh;
+     min-width: 100vh;
     background: purple;
     background-size: cover;
     transition: .3s ease;
@@ -481,6 +481,7 @@ transition: .3s;
 
 
 }
+
 
 
 
