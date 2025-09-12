@@ -51,7 +51,8 @@ body{
 
 
 .main{
-    min-height: 500px;
+    min-height: 200vh;
+     min-width: 200vh;
     background: purple;
     background-size: cover;
     transition: .3s ease;
@@ -478,5 +479,6 @@ transition: .3s;
 
 
 }
+
 
 
