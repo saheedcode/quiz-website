@@ -163,8 +163,8 @@ function showResultBox() {
 
     const circularProgress = document.querySelector('.circular-progress');
     const progressValue = document.querySelector('.progress-value');
-//erroe
-    let progressStartValue = -1;
+//error
+    let progressStartValue = 0;
     console.log(progressStartValue)
     let progressEndValue = (userScore / questions.length) * 100;
     let speed = 20;
@@ -186,5 +186,6 @@ circularProgress.style.background = `conic-gradient(#c40094 ${progressStartValue
     }, speed);
 
 }
+
 
 
